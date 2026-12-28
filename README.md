@@ -9,3 +9,21 @@ Here you'll find my solutions to various machine learning and deep learning prob
 TensorTonic is a platform where you can implement core algorithms of Machine Learning from scratch.
 
 This repository contains my personal solutions to these problems, automatically synchronized from the platform.
+
+
+<!-- tensortonic:start -->
+# Akriti Rauniyar's TensorTonic Solutions
+
+Verified machine learning implementations completed on [TensorTonic](https://www.tensortonic.com/?utm_source=github&utm_medium=community&utm_campaign=solutions).
+
+<p align="center">
+  <img src="https://www.tensortonic.com/api/badge/akritirauniyar26.svg" alt="TensorTonic Verified Solutions" width="100%" />
+</p>
+
+| Problem | Description |
+|---|---|
+| [Tabular Q-Learning (Single Update)](https://www.tensortonic.com/problems/q-learning-update?utm_source=github&utm_medium=community&utm_campaign=solutions) | Perform one tabular Q-learning update from reward, discount, learning rate, and the best next-state value. |
+| [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
+
+View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/akritirauniyar26?utm_source=github&utm_medium=community&utm_campaign=solutions)
+<!-- tensortonic:end -->
